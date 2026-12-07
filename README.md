@@ -77,6 +77,7 @@ Admin → Connections:
 | Database | `traindb` |
 
 ![postgresql_conn](images/03_connection_form.png)
+![Grid görünümü](images/04_dag_grid.png)
 
 ## 3. DAG
 
@@ -91,7 +92,8 @@ Task zinciri: `create_staging_schema → load_orders → load_order_items → lo
 
 ### Çalıştırma sonucu
 
-![Grid görünümü](images/04_dag_grid.png)
+![Grid görünümü](images/04_dag_grid2.png)
+![Grid görünümü](images/04_dag_grid3.png)
 
 ![Graph görünümü](images/05_dag_graph.png)
 
